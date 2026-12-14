@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+* { box-sizing: border-box; }
+body { margin: 0; background: #101010; color: #f5f0e9; font-family: 'DM Sans', sans-serif; }
+.app { min-height: 100vh; }
+.topbar { height: 75px; padding: 0 7%; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #292929; }
+.brand { display: flex; gap: 12px; align-items: center; font-weight: 700; letter-spacing: 2px; }
+.brand svg { color: #c4a77d; }
+.status, .eyebrow { color: #a89578; font-size: 11px; letter-spacing: 2px; }
+.library { max-width: 850px; margin: 110px auto; padding: 25px; }
+.intro h1 { font-family: 'Playfair Display', serif; font-size: clamp(45px, 7vw, 75px); line-height: 1.1; font-weight: 500; margin: 22px 0; }
+.intro p { color: #999; line-height: 1.8; }
+.upload { margin-top: 55px; min-height: 210px; border: 1px dashed #665a49; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; cursor: pointer; transition: .2s; text-align: center; padding: 20px; }
+.upload:hover { background: #191714; border-color: #c4a77d; }
+.upload svg { color: #c4a77d; }
+.upload h2 { font-size: 19px; margin-bottom: 2px; }
+.upload p, .error { color: #999; }
+.error { color: #ff8e8e; }
+.reader { max-width: 850px; margin: 55px auto; padding: 25px; }
+.reader-heading { display: flex; gap: 12px; color: #c4a77d; border-bottom: 1px solid #292929; padding-bottom: 20px; }
+.chapter-content { max-width: 690px; margin: 90px auto; }
+.chapter-content h1 { font-family: 'Playfair Display', serif; font-size: 42px; font-weight: 500; margin: 20px 0 40px; }
+.story { white-space: pre-wrap; font-family: 'Playfair Display', serif; font-size: 20px; line-height: 2; color: #d5cec3; }
+.controls { display: flex; align-items: center; justify-content: space-between; border-top: 1px solid #292929; padding-top: 25px; }
+button { background: #c4a77d; color: #17130e; border: none; border-radius: 6px; padding: 12px 18px; display: flex; align-items: center; gap: 8px; cursor: pointer; font-weight: 600; }
+button:disabled { opacity: .3; cursor: not-allowed; }
+.coming { margin-top: 50px; padding: 20px; border: 1px solid #292929; border-radius: 8px; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; color: #c4a77d; }
+.coming small { width: 100%; color: #777; }
+.back-button { margin-top: 22px; background: #292929; color: #eee; }
+@media (max-width: 600px) {
+  .library, .reader { margin: 55px auto; }
+  .chapter-content { margin: 55px auto; }
+  .story { font-size: 18px; }
+  .topbar { padding: 0 5%; }
+}
